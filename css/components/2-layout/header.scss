@@ -1,0 +1,174 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background-color: rgba($main, 0.2);
+  transition: 0.3s ease;
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    background-color: #dddddd;
+    .header {
+      &__inner {
+        &-logo {
+          width: 300px;
+        }
+      }
+    }
+  }
+  &::before {
+    position: absolute;
+    right: 0;
+    width: 53%;
+    height: 100%;
+    content: "";
+    background-color: $main;
+    pointer-events: none;
+  }
+  &::after {
+    position: absolute;
+    top: 0;
+    right: calc(53% - 1px);
+    height: 100%;
+    content: "";
+    width: 8.4%;
+    background-color: $main;
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    pointer-events: none;
+  }
+  &__inner {
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    &-logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 424px;
+      transition: 0.3s ease;
+      img {
+        width: 100%;
+      }
+    }
+  }
+}
+// 1380px
+@mixin header-xxxlg-xxxxlg {
+  .header {
+    &.sticky {
+      .header {
+        &__inner {
+          &-logo {
+            width: 250px;
+          }
+        }
+      }
+    }
+    &::after {
+      width: 8%;
+    }
+    &__inner {
+      &-logo {
+        width: 360px;
+      }
+    }
+  }
+}
+// 1180px
+@mixin header-xlg-xxlg {
+  .header {
+    &.sticky {
+      .header {
+        &__inner {
+          &-logo {
+            width: 220px;
+          }
+        }
+      }
+    }
+    &::after {
+      width: 7.4%;
+    }
+    &__inner {
+      padding: 16px 0;
+      &-logo {
+        width: 300px;
+      }
+    }
+  }
+}
+// 1024px
+@mixin header-lg-xlg {
+  .header {
+    &.sticky {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      animation-name: sticky;
+      animation-duration: 0.4s;
+      background-color: #dddddd;
+      .header {
+        &__inner {
+          &-logo {
+            width: 160px;
+          }
+        }
+      }
+    }
+    &::after {
+      width: 4.5%;
+    }
+    &__inner {
+      padding: 10px 0;
+      &-logo {
+        width: 160px;
+      }
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &.sticky {
+      .header {
+        &__inner {
+          &-logo {
+            width: 130px;
+          }
+        }
+      }
+    }
+    &::before {
+      width: 100%;
+    }
+    &::after {
+      display: none;
+    }
+    &__inner {
+      padding: 10px 0;
+      &-logo {
+        width: 130px;
+      }
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

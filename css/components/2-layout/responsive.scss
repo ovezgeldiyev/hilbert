@@ -1,0 +1,161 @@
+// 1500px
+@include xxxxlg-xxxxxlg {
+  h1,
+  h2 {
+    font-size: 50px;
+    line-height: 130%;
+  }
+  //   @include intro-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  h1,
+  h2 {
+    font-size: 45px;
+  }
+  h3 {
+    font-size: 25px;
+    line-height: 130%;
+  }
+  p {
+    &.sm {
+      font-size: 14px;
+      line-height: 140%;
+    }
+  }
+  body {
+    font-size: 16px;
+    line-height: 150%;
+  }
+  .main {
+    padding-top: 172px;
+  }
+  .anchor {
+    position: relative;
+    top: -172px;
+  }
+  @include header-xxxlg-xxxxlg;
+  @include nav-xxxlg-xxxxlg;
+  @include intro-xxxlg-xxxxlg;
+  @include about-xxxlg-xxxxlg;
+  @include discover-xxxlg-xxxxlg;
+  @include info-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  //   @include intro-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1,
+  h2 {
+    font-size: 40px;
+  }
+  h3 {
+    font-size: 22px;
+  }
+  .main {
+    padding-top: 158px;
+  }
+  .anchor {
+    position: relative;
+    top: -158px;
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include intro-xlg-xxlg;
+  @include about-xlg-xxlg;
+  @include discover-xlg-xxlg;
+  @include info-xlg-xxlg;
+  @include contact-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1,
+  h2 {
+    font-size: 35px;
+  }
+  .main {
+    padding-top: 95.95px;
+
+  }
+  .anchor {
+    top: -95.95px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include footer-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1,
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+
+  @include intro-md-lg;
+  @include about-md-lg;
+  @include discover-md-lg;
+  @include info-md-lg;
+  @include contact-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1,
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    font-size: 18px;
+  }
+  //   @include intro-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include intro-sm-md-extra;
+  @include discover-sm-md-extra;
+  @include contact-sm-md-extra;
+  @include footer-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  .main {
+    padding-top: 81.72px;
+    &::before {
+      width: 100%;
+      top: 81.72px;
+      height: 50%;
+      opacity: 0.08;
+    }
+    &::after {
+      height: 50%;
+      opacity: 0.08;
+    }
+  }
+  .anchor {
+    top: -81.72px;
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include about-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  //   @include intro-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include intro-xxxsm-xxsm;
+}
